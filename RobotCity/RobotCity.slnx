@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="RobotCity.vcxproj" />
+  <Project Path="RobotCity.vcxproj" Id="87b693eb-30b6-4033-9b6d-870dc50b42ba" />
 </Solution>
