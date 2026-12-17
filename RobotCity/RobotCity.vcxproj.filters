@@ -24,6 +24,15 @@
     <ClInclude Include="FCFS.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="SRTF.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ResultsTable.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Metrics.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Validation.cpp">

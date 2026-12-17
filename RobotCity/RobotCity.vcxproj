@@ -140,7 +140,10 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="FCFS.h" />
+    <ClInclude Include="Metrics.h" />
     <ClInclude Include="Mission.h" />
+    <ClInclude Include="ResultsTable.h" />
+    <ClInclude Include="SRTF.h" />
     <ClInclude Include="Validation.h" />
   </ItemGroup>
   <ItemGroup>
